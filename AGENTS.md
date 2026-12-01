@@ -10,4 +10,4 @@ agent loop.
 - `git remote -v` shows the GitHub origin for this entry.
 - `git push origin <branch>` succeeds before the form is resubmitted.
 - `git rev-parse HEAD` matches the commit_sha submitted.
-- `git ls-remote origin` lists that commit on the remote branch.
+- `git ls-remote origin` shows the pushed commit on the remote branch.
