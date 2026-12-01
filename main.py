@@ -11,8 +11,9 @@ from pathlib import Path
 OUTPUT = Path("/output/entry.txt")
 
 ENTRY = (
-    "I told the team I was stuck in traffic, but really I was stuck "
-    "deciding whether the standup was worth getting dressed for."
+    "I missed standup because my cat sat on my laptop and typed "
+    "\"standup is cancelled\" into the calendar invite, so now I "
+    "have to attend the meeting my cat scheduled instead."
 )
 
 
